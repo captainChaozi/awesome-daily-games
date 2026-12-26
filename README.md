@@ -441,6 +441,7 @@ Daily games receiving notable attention this month.
 - [LinkedIn - Tango](https://www.linkedin.com/games/tango) — Use your reasoning skills to harmonize the grid with a symbol in every cell. · [Daily Game Index](https://dailygameindex.com/games/linkedin-tango/)
 - [LinkyGrid - Wiki](https://www.linkygrid.com/wiki) — Draw links between Wikipedia pages arranged in a hexagon or nonagon. · [Daily Game Index](https://dailygameindex.com/games/linkygrid-wiki/)
 - [Mathler](https://www.mathler.com/) — Guess the hidden equation in no more than six attempts. · [Daily Game Index](https://dailygameindex.com/games/mathler/)
+- [Merge Orbit](https://gleeport.com/games/merge-orbit/) — Drop small worlds into a circular gravity well and merge matching pairs before the pile spills over the ring.
 - [Meowdoku](https://www.meowdoku.org/) — Solve and learn Meowdoku, the cat logic puzzle game. · [Daily Game Index](https://dailygameindex.com/games/meowdoku/)
 - [Moneyline](https://www.fromthethink.com/moneyline) — Solve Moneyline, a daily over-under trivia game from From The Think. · [Daily Game Index](https://dailygameindex.com/games/moneyline/)
 - [Motion Path](https://motionpath.app/) — Solve MotionPath, a mobile-friendly browser memory game with path tracing, dot recall, and rhythm challenges. · [Daily Game Index](https://dailygameindex.com/games/motion-path/)
